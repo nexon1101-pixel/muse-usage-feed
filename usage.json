@@ -1,7 +1,7 @@
 {
     "plan": "Power",
     "weekly": {
-        "usedPercent": 27,
+        "usedPercent": 30,
         "cycleStart": "2026-12-17T01:44:00+09:00",
         "resetAt": "2026-12-24T01:44:00+09:00"
     },
@@ -9,5 +9,5 @@
         "usedPercent": 10,
         "remainingTokens": 2700000000
     },
-    "updatedAt": "2026-12-18T03:00:01+09:00"
+    "updatedAt": "2026-12-18T06:00:24+09:00"
 }
